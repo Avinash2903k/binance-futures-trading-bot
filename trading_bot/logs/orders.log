@@ -1,0 +1,8 @@
+2026-02-13 16:14:38,058 - INFO - Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-13 16:14:39,353 - INFO - Order Response: {}
+2026-02-13 16:15:51,910 - INFO - Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-13 16:15:53,034 - INFO - Order Response: {}
+2026-02-13 16:16:14,573 - INFO - Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-13 16:16:15,506 - INFO - Order Response: {}
+2026-02-13 16:17:12,440 - INFO - Order Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 80000.0, 'timeInForce': 'GTC'}
+2026-02-13 16:17:13,473 - INFO - Order Response: {}
